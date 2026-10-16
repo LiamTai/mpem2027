@@ -1318,7 +1318,145 @@
 
     <div class="prog-section">
       <h3 class="prog-section-title">タイムテーブル</h3>
-      <div class="prog-coming-soon">🔧 準備中 — 演題募集終了後に掲載予定です</div>
+      <p style="margin-bottom:16px; font-size:13px; color:#7a6060; background:#f9f0f3; border-left:3px solid #85023e; padding:8px 14px; border-radius:0 4px 4px 0;">
+        ※ 現在公開中のタイムテーブルは変更になる可能性がありますのでご了承ください。
+      </p>
+
+      <!-- Day tabs -->
+      <div style="display:flex; gap:8px; margin-bottom:0;">
+        <button id="tt-tab-day1" onclick="switchTtTab('day1')"
+          style="padding:8px 20px; border:2px solid #85023e; border-bottom:none; border-radius:6px 6px 0 0;
+                 background:#85023e; color:#fff; font-size:13px; font-weight:600; cursor:pointer; font-family:inherit;">
+          2月20日（土）
+        </button>
+        <button id="tt-tab-day2" onclick="switchTtTab('day2')"
+          style="padding:8px 20px; border:2px solid #d0b0bb; border-bottom:none; border-radius:6px 6px 0 0;
+                 background:#fff; color:#85023e; font-size:13px; font-weight:600; cursor:pointer; font-family:inherit;">
+          2月21日（日）
+        </button>
+      </div>
+
+      <!-- Day 1 -->
+      <div id="tt-day1" style="border:2px solid #85023e; border-radius:0 6px 6px 6px; overflow:hidden; margin-bottom:0;">
+        <table style="width:100%; border-collapse:collapse; font-size:14px;">
+          <thead>
+            <tr style="background:#85023e; color:#fff;">
+              <th style="padding:10px 14px; text-align:center; width:130px; font-weight:600; white-space:nowrap;">時刻</th>
+              <th style="padding:10px 14px; text-align:left; font-weight:600;">内容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">09:00 – 09:30</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">受付 &amp; ポスター貼付</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">09:30 – 09:40</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">大会長・理事長ご挨拶・事務連絡（10分）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">09:40 – 11:45</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>シンポジウム①</strong>（25分×5名）</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">11:45 – 13:00</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">集合写真・昼食（ランチョンセミナー）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">13:00 – 14:40</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>一般口頭発表①</strong>（8演題程度・15分×8名）</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">14:40 – 15:40</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>ポスターセッション</strong>（コーヒー提供）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">15:40 – 17:40</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>一般口頭発表②</strong>（8演題程度・15分×8名）</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">17:40 – 17:50</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">インターバル（休憩）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">17:50 – 18:30</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>特別講演①</strong>　石川 俊平 先生</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap;">19:00 頃〜</td>
+              <td style="padding:10px 14px;"><strong>懇親会</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Day 2 -->
+      <div id="tt-day2" style="display:none; border:2px solid #85023e; border-radius:0 6px 6px 6px; overflow:hidden; margin-bottom:0;">
+        <table style="width:100%; border-collapse:collapse; font-size:14px;">
+          <thead>
+            <tr style="background:#85023e; color:#fff;">
+              <th style="padding:10px 14px; text-align:center; width:130px; font-weight:600; white-space:nowrap;">時刻</th>
+              <th style="padding:10px 14px; text-align:left; font-weight:600;">内容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">08:30 – 09:00</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">会場準備</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">09:00 – 11:00</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>シンポジウム②</strong>（若手シンポジウム・20分×6名）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">11:00 – 11:10</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">インターバル（休憩）</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">11:10 – 11:50</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>特別講演②</strong>　三島 英換 先生</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">11:50 – 12:05</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">総会</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">12:05 – 12:50</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">昼食（ビュッフェ形式・ポスター展示スペース）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">12:50 – 13:00</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;">インターバル（ポスター撤収）</td>
+            </tr>
+            <tr>
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap; border-bottom:1px solid #e8d8de;">13:00 – 14:15</td>
+              <td style="padding:10px 14px; border-bottom:1px solid #e8d8de;"><strong>シンポジウム③</strong>（25分×3名）</td>
+            </tr>
+            <tr style="background:#fdf8f9;">
+              <td style="padding:10px 14px; text-align:center; color:#85023e; font-weight:600; white-space:nowrap;">14:15 – 14:30</td>
+              <td style="padding:10px 14px;">発表賞 結果発表・総括講評・解散</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <script>
+      function switchTtTab(day) {
+        var d1 = document.getElementById('tt-day1');
+        var d2 = document.getElementById('tt-day2');
+        var t1 = document.getElementById('tt-tab-day1');
+        var t2 = document.getElementById('tt-tab-day2');
+        if (day === 'day1') {
+          d1.style.display = 'block'; d2.style.display = 'none';
+          t1.style.background = '#85023e'; t1.style.color = '#fff'; t1.style.borderColor = '#85023e';
+          t2.style.background = '#fff'; t2.style.color = '#85023e'; t2.style.borderColor = '#d0b0bb';
+        } else {
+          d1.style.display = 'none'; d2.style.display = 'block';
+          t2.style.background = '#85023e'; t2.style.color = '#fff'; t2.style.borderColor = '#85023e';
+          t1.style.background = '#fff'; t1.style.color = '#85023e'; t1.style.borderColor = '#d0b0bb';
+        }
+      }
+      </script>
     </div>
 
     <button class="back-btn" onclick="showPage('home')" style="margin-top:32px;">← ホームに戻る</button>
@@ -1574,7 +1712,13 @@
       var oc = b.getAttribute('onclick');
       if (oc && oc.indexOf(id) !== -1) b.classList.add('active');
     });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    // Scroll to nav bar so content is immediately visible
+    var nav = document.querySelector('.nav-buttons');
+    if (nav) {
+      nav.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }
 
   function loadHeroImage(event) {
