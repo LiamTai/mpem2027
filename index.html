@@ -614,6 +614,26 @@
     transform: translateY(-1px);
   }
 
+  /* 副次的な導線（外部フォーム等）用 */
+  .section-page-btn--ghost {
+    background: transparent;
+    color: var(--wine);
+    border: 1.5px solid var(--wine);
+    padding: 8.5px 22px;
+  }
+  .section-page-btn--ghost:hover {
+    background: var(--wine-pale);
+    color: var(--wine-dark);
+  }
+
+  .section-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
 
   .map-link-block {
     border: 1px solid var(--border);
@@ -1186,10 +1206,12 @@
         <div class="section-card-items">
           <div class="section-card-item">💴 <strong>参加費：</strong>一般登録 7,000円／学生（学部生・大学院生） 3,000円</div>
           <div class="section-card-item">🍽 <strong>情報交換会費：</strong>一般登録 5,000円／学生（学部生・大学院生） 1,000円</div>
+          <div class="section-card-item">💳 <strong>お支払い：</strong>事前のお振込をお願いいたします（2027年1月31日（日）まで）。振込先口座は参加登録ページに記載しています。</div>
         </div>
-        <div style="margin-top:16px;">
+        <div class="section-btn-row">
+          <button class="section-page-btn" onclick="showPage('registration')">参加登録ページへ →</button>
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSd7p0olbGjMNzj5RWEkPdjt0tNr6_9j6Pwy-kthU_oP8Yb98g/viewform?usp=dialog"
-             target="_blank" class="section-page-btn" style="display:inline-block;">
+             target="_blank" class="section-page-btn section-page-btn--ghost">
             参加登録フォームへ →
           </a>
         </div>
